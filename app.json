@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Cocktail Book",
+    "slug": "cocktail-book",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "cocktailbook",
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0A00"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

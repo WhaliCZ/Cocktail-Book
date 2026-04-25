@@ -1,0 +1,28 @@
+export const theme = {
+  colors: {
+    background: '#0F0A00',
+    surface: '#1C1400',
+    surfaceElevated: '#261C00',
+    border: '#3D2E00',
+    amber: '#E8920F',
+    amberLight: '#FAC75A',
+    amberPale: '#2A1E00',
+    text: '#FAF0DC',
+    textMuted: '#A08060',
+    textFaint: '#5A4020',
+    green: '#4A7C3F',
+    greenBg: '#1A2E18',
+    white: '#FFFFFF',
+  },
+  prep: {
+    shake: { bg: '#0C1F3D', text: '#5BA3F5' },
+    build: { bg: '#0F2A14', text: '#5DBF6E' },
+    'dirty shake': { bg: '#2A1A00', text: '#E8920F' },
+    throw: { bg: '#2A0F1A', text: '#E87AA0' },
+    swizzle: { bg: '#1A0A2A', text: '#A87AE8' },
+    stir: { bg: '#0A1F2A', text: '#5AB8D4' },
+  },
+  spacing: { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 },
+  radius: { sm: 8, md: 12, lg: 16, xl: 24, full: 999 },
+  font: { sm: 12, base: 14, md: 16, lg: 20, xl: 24, xxl: 32 },
+} as const;
