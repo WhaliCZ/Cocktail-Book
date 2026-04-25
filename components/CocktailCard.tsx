@@ -25,7 +25,6 @@ export default function CocktailCard({ cocktail, onDelete }: Props) {
         ])
       }
       style={{
-        flex: 1,
         minHeight: 170,
         borderRadius: theme.radius.lg,
         borderWidth: 1,

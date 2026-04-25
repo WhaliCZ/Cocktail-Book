@@ -15,6 +15,9 @@ export default function EditCocktailScreen() {
   const initial = useMemo<CocktailInsert | undefined>(() => {
     if (!cocktail) return undefined;
     return {
+      bar_name: cocktail.bar_name,
+      menu_name: cocktail.menu_name,
+      menu_photo_uri: cocktail.menu_photo_uri,
       name: cocktail.name,
       preparation: cocktail.preparation,
       glass: cocktail.glass,

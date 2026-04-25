@@ -1,7 +1,7 @@
 import { useLocalSearchParams, router } from 'expo-router';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Pencil, Trash2 } from 'lucide-react-native';
-import { Alert, ScrollView, Text, TouchableOpacity, View } from 'react-native';
+import { Alert, Image, ScrollView, Text, TouchableOpacity, View } from 'react-native';
 import PrepBadge from '@/components/PrepBadge';
 import { theme } from '@/constants/theme';
 import { supabase } from '@/lib/supabase';
@@ -77,6 +77,9 @@ export default function CocktailDetailScreen() {
         </View>
 
         <Text style={{ color: theme.colors.white, fontSize: theme.font.xxl, fontWeight: '900' }}>{cocktail.name}</Text>
+        <Text style={{ color: theme.colors.textMuted, marginTop: 6 }}>
+          {cocktail.bar_name} • {cocktail.menu_name}
+        </Text>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 10 }}>
           <PrepBadge preparation={cocktail.preparation} />
           <Text style={{ color: theme.colors.textMuted }}>{cocktail.glass}</Text>
@@ -84,6 +87,20 @@ export default function CocktailDetailScreen() {
       </LinearGradient>
 
       <View style={{ padding: theme.spacing.lg, gap: 14 }}>
+        {cocktail.menu_photo_uri ? (
+          <Image
+            source={{ uri: cocktail.menu_photo_uri }}
+            resizeMode="cover"
+            style={{
+              width: '100%',
+              height: 180,
+              borderRadius: theme.radius.lg,
+              borderWidth: 1,
+              borderColor: theme.colors.border,
+            }}
+          />
+        ) : null}
+
         <Text style={{ color: theme.colors.amberLight, fontWeight: '800', fontSize: theme.font.lg }}>Suroviny</Text>
         <View style={{ gap: 10 }}>
           {cocktail.ingredients.map((ingredient) => (

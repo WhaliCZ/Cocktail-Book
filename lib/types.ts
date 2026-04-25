@@ -2,6 +2,9 @@ export type Preparation = 'shake' | 'build' | 'dirty shake' | 'throw' | 'swizzle
 
 export interface Cocktail {
   id: string;
+  bar_name: string;
+  menu_name: string;
+  menu_photo_uri: string;
   name: string;
   preparation: Preparation;
   glass: string;

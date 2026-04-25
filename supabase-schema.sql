@@ -1,5 +1,8 @@
 create table cocktails (
   id uuid default gen_random_uuid() primary key,
+  bar_name text not null default 'Neznámý bar',
+  menu_name text not null default 'Hlavní menu',
+  menu_photo_uri text not null default '',
   name text not null,
   preparation text not null check (
     preparation in ('shake','build','dirty shake','throw','swizzle','stir')
